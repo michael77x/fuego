@@ -275,7 +275,7 @@ function renderParticipants() {
         if (p.ninos.length > 0) {
             const items = p.ninos.map(n => {
                 const emoji = n.genero === 'm' ? '👦' : '👧';
-                const edadStr = n.edad === 0 ? '< 1 año' : `${n.edad} año${n.edad === 1 ? '' : 's'}`;
+                const edadStr = n.edad === 0 ? 'Bebé' : `${n.edad} año${n.edad === 1 ? '' : 's'}`;
                 return `<li>${emoji} ${n.nombre} — ${edadStr}</li>`;
             }).join('');
             detalleHtml = `<ul class="children-list">${items}</ul>`;
