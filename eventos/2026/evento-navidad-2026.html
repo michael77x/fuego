@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../system/icono.ico">
+    <title>Navidad 2026 - Urb. Bonavila Etapa Fuego</title>
+    <link rel="stylesheet" href="../../styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .page-header--navidad {
+            background: linear-gradient(135deg, #0d3b1e 0%, #1a6b3a 45%, #e63946 100%);
+        }
+    </style>
+</head>
+<body>
+    <header class="page-header page-header--navidad">
+        <nav id="site-navbar" class="navbar"></nav>
+        <script src="../../navbar.js"></script>
+        <div class="page-header-content">
+            <span class="page-breadcrumb">
+                <a href="../../index.html">Inicio</a> / <a href="../../eventos.html">Eventos</a> / Navidad 2026
+            </span>
+            <h1>🎄 Navidad 2026</h1>
+            <p>¡Celebremos juntos la Navidad! Una fiesta especial para los niños y niñas de Bonavila Etapa Fuego</p>
+            <div class="event-date-badge">Domingo, 20 de Diciembre de 2026 — 14:00 a 18:00</div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section section-alt">
+            <div class="container">
+                <div class="tabs ev-tabs">
+                    <div class="tab-buttons" role="tablist">
+                        <button class="tab-btn active" data-tab="nav-hogares" role="tab">🏠 Hogares Participantes</button>
+                        <button class="tab-btn" data-tab="nav-programa" role="tab">📅 Actividades</button>
+                        <button class="tab-btn" data-tab="nav-info" role="tab">📋 Información</button>
+                        <button class="tab-btn" data-tab="nav-totales" role="tab">📊 Totales</button>
+                    </div>
+
+                    <!-- TAB 1: HOGARES PARTICIPANTES -->
+                    <div class="tab-content active" id="nav-hogares" role="tabpanel">
+                        <div class="table-toolbar">
+                            <h3>🏠 Listado de Hogares Participantes</h3>
+                            <input type="text" id="tableSearch" class="table-search" placeholder="Buscar familia, manzana..." oninput="filterTable()">
+                            <button class="btn btn--export" onclick="exportToXlsx()">⬇ Exportar XLSX</button>
+                        </div>
+                        <div class="table-wrapper">
+                            <table class="participants-table" id="participantsTable">
+                                <thead>
+                                    <tr>
+                                        <th>Mz.</th>
+                                        <th>Villa</th>
+                                        <th>Familia</th>
+                                        <th>Cuota</th>
+                                        <th>Recaudación</th>
+                                        <th>N.º Niños</th>
+                                        <th>Detalle</th>
+                                        <th>Donación</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                        <p class="table-footer-note">Total de registros: <strong id="rowCount">0</strong> hogar(es) participante(s).</p>
+                    </div>
+
+                    <!-- TAB 2: ACTIVIDADES -->
+                    <div class="tab-content" id="nav-programa" role="tabpanel">
+                        <div class="events-timeline">
+                            <div class="event-card">
+                                <div class="event-time" style="background: linear-gradient(135deg,#0d3b1e,#1a6b3a);">14:00</div>
+                                <div class="event-body">
+                                    <span class="event-icon">🎪</span>
+                                    <h3>Recepción y Bienvenida</h3>
+                                    <p>Apertura del evento en el Club de la urbanización.</p>
+                                    <span class="event-location">📍 Club de la urbanización</span>
+                                </div>
+                            </div>
+                            <div class="event-card">
+                                <div class="event-time" style="background: linear-gradient(135deg,#0d3b1e,#1a6b3a);">14:30</div>
+                                <div class="event-body">
+                                    <span class="event-icon">🎮</span>
+                                    <h3>Juegos y Actividades</h3>
+                                    <p>Dinámicas y juegos navideños para los niños y niñas de la comunidad.</p>
+                                </div>
+                            </div>
+                            <div class="event-card">
+                                <div class="event-time" style="background: linear-gradient(135deg,#0d3b1e,#1a6b3a);">16:00</div>
+                                <div class="event-body">
+                                    <span class="event-icon">🎁</span>
+                                    <h3>Entrega de Regalos</h3>
+                                    <p>El momento más esperado: Papa Noel entrega los regalos a cada niño y niña.</p>
+                                </div>
+                            </div>
+                            <div class="event-card">
+                                <div class="event-time" style="background: linear-gradient(135deg,#0d3b1e,#1a6b3a);">17:00</div>
+                                <div class="event-body">
+                                    <span class="event-icon">🍬</span>
+                                    <h3>Bocaditos y Bebidas</h3>
+                                    <p>Compartir comunitario con las donaciones de los vecinos participantes.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB 3: INFORMACIÓN -->
+                    <div class="tab-content" id="nav-info" role="tabpanel">
+                        <div class="event-info-box" style="box-shadow:none;border-left:none;padding:0;">
+                            <h3 style="margin-bottom:20px;">📋 Información Importante</h3>
+                            <ul>
+                                <li><strong>Fecha:</strong> Domingo, 20 de Diciembre de 2026</li>
+                                <li><strong>Horario:</strong> 14:00 a 18:00</li>
+                                <li><strong>Lugar:</strong> Club de la urbanización</li>
+                                <li><strong>Cuota:</strong> $7 por niño/a (cubre el regalo de Navidad)</li>
+                                <li><strong>Edades:</strong> Niños y niñas de la comunidad</li>
+                                <li><strong>Donaciones:</strong> Se reciben donaciones de bocaditos, bebidas, dulces y dinero</li>
+                                <li><strong>Acompañante:</strong> Cada niño debe asistir con un adulto responsable</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- TAB 4: TOTALES -->
+                    <div class="tab-content" id="nav-totales" role="tabpanel">
+                        <h3 style="margin-bottom:20px;">📊 Resumen de Recaudación</h3>
+                        <div class="summary-grid">
+                            <div class="summary-card summary-card--pending">
+                                <p class="summary-label">Pendiente</p>
+                                <p class="summary-value" id="stat-pending-count">0</p>
+                                <p class="summary-sub" id="stat-pending-usd">$0</p>
+                            </div>
+                            <div class="summary-card summary-card--paid">
+                                <p class="summary-label">Pagado</p>
+                                <p class="summary-value" id="stat-paid-count">0</p>
+                                <p class="summary-sub" id="stat-paid-usd">$0</p>
+                            </div>
+                            <div class="summary-card summary-card--kids">
+                                <p class="summary-label">Total Niños</p>
+                                <p class="summary-value" id="stat-total-kids">0</p>
+                            </div>
+                            <div class="summary-card summary-card--boy">
+                                <p class="summary-label">Niños 👦</p>
+                                <p class="summary-value" id="stat-boys">0</p>
+                            </div>
+                            <div class="summary-card summary-card--girl">
+                                <p class="summary-label">Niñas 👧</p>
+                                <p class="summary-value" id="stat-girls">0</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="../../footer.js"></script>
+    <script src="https://cdn.sheetjs.com/xlsx-latest/package/dist/xlsx.full.min.js"></script>
+    <script src="data-navidad.js"></script>
+    <script src="../../script.js"></script>
+</body>
+</html>

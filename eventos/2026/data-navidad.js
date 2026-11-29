@@ -1,0 +1,305 @@
+const participantesNavidad = [
+    /* ── Mz. 6919 ────────────────────────────────────────────── */
+    {
+        mz: "6919", villa: "10", familia: "Paredes Espinoza",
+        cuota: "pendiente", recaudacion: 7,
+        donacion: "Bocaditos",
+        ninos: [
+            { nombre: "José Andrés Paredes Espinoza", edad: 5, genero: "m" }
+        ]
+    },
+    {
+        mz: "6919", villa: "11", familia: "Astudillo",
+        cuota: "pendiente", recaudacion: 7,
+        ninos: [
+            { nombre: "Ámbar Astudillo", edad: 13, genero: "f" }
+        ]
+    },
+    {
+        mz: "6919", villa: "20", familia: "Salas Coello",
+        cuota: "n/a", recaudacion: 0,
+        donacion: "Juguete de niño",
+        ninos: []
+    },
+    {
+        mz: "6919", villa: "21", familia: "Del Campo",
+        cuota: "pendiente", recaudacion: 14,
+        ninos: [
+            { nombre: "Elian Benavides", edad: 10, genero: "m" },
+            { nombre: "Isabella Ortiz", edad: 0, genero: "f" }
+        ]
+    },
+    {
+        mz: "6919", villa: "22", familia: "Sabagay Suárez",
+        cuota: "pendiente", recaudacion: 7,
+        ninos: [
+            { nombre: "Emma Sabagay", edad: 7, genero: "f" }
+        ]
+    },
+    /* ── Mz. 6920 ────────────────────────────────────────────── */
+    {
+        mz: "6920", villa: "6", familia: "Soriano García",
+        cuota: "pendiente", recaudacion: 84,
+        donacion: "Bocaditos sal",
+        ninos: [
+            { nombre: "Julio Eduardo Soriano Crespo", edad: 7, genero: "m" },
+            { nombre: "Dalia Cepeda Solorzano", edad: 11, genero: "f" },
+            { nombre: "Joaquin Cepeda Solorzano", edad: 8, genero: "m" },
+            { nombre: "James Solorzano Larrea", edad: 3, genero: "m" },
+            { nombre: "Isabela Solorzano Larrea", edad: 5, genero: "f" },
+            { nombre: "Emily Solorzano Larrea", edad: 15, genero: "f" },
+            { nombre: "Andrea Mendoza Gomez", edad: 11, genero: "f" },
+            { nombre: "Mathias Mendoza Gomez", edad: 15, genero: "m" },
+            { nombre: "Isaac Douglas Jordan Villamar", edad: 13, genero: "m" },
+            { nombre: "Ashley Melany Jordan Villamar", edad: 7, genero: "f" },
+            { nombre: "Aaron Ezequiel Jordan Villamar", edad: 1, genero: "m" },
+            { nombre: "Thiago Moises Marcillo Chilan", edad: 4, genero: "m" }
+        ]
+    },
+    {
+        mz: "6920", villa: "14", familia: "Redrovan Rugel",
+        cuota: "pendiente", recaudacion: 21,
+        donacion: "Sanduches y 4 gaseosas",
+        ninos: [
+            { nombre: "Benjamín Redrovan Rugel", edad: 7, genero: "m" },
+            { nombre: "Belén Martínez Alejandro", edad: 11, genero: "f" },
+            { nombre: "Yssabel Pérez Veloz", edad: 8, genero: "f" }
+        ]
+    },
+    {
+        mz: "6920", villa: "15", familia: "Andrade Lucas",
+        cuota: "pendiente", recaudacion: 7,
+        donacion: "2 docenas de paletas",
+        ninos: [
+            { nombre: "Por confirmar", edad: 5, genero: "m" }
+        ], detalle: "Nombre del niño pendiente de confirmar"
+    },
+    {
+        mz: "6920", villa: "16", familia: "Chancay Gaona",
+        cuota: "pendiente", recaudacion: 7,
+        donacion: "Empanadas",
+        ninos: [
+            { nombre: "Jeremías Chancay", edad: 7, genero: "m" }
+        ]
+    },
+    /* ── Mz. 6921 ────────────────────────────────────────────── */
+    {
+        mz: "6921", villa: "10", familia: "Garzón Erazo",
+        cuota: "pendiente", recaudacion: 7,
+        donacion: "Por confirmar",
+        ninos: [
+            { nombre: "Alice Garzón Erazo", edad: 7, genero: "f" }
+        ]
+    },
+    /* ── Mz. 6922 ────────────────────────────────────────────── */
+    {
+        mz: "6922", villa: "11", familia: "Rodriguez Manzaba",
+        cuota: "pendiente", recaudacion: 7,
+        donacion: "Por confirmar",
+        ninos: [
+            { nombre: "Bradley Ezequiel", edad: 5, genero: "m" }
+        ]
+    },
+    {
+        mz: "6922", villa: "13", familia: "Quiñónez Medina",
+        cuota: "pendiente", recaudacion: 7,
+        donacion: "Funda de caramelos y paquete de galletas Tango",
+        ninos: [
+            { nombre: "Kiana Quiñónez Medina", edad: 2, genero: "f" }
+        ]
+    },
+    /* ── Mz. 6923 ────────────────────────────────────────────── */
+    {
+        mz: "6923", villa: "5", familia: "Remache Pincay",
+        cuota: "pendiente", recaudacion: 14,
+        donacion: "50 empanaditas",
+        ninos: [
+            { nombre: "Ariana Arlette", edad: 10, genero: "f" },
+            { nombre: "Liam Abdiel", edad: 1, genero: "m" }
+        ]
+    },
+    /* ── Mz. 6924 ────────────────────────────────────────────── */
+    {
+        mz: "6924", villa: "7", familia: "Calderón Heredero",
+        cuota: "pendiente", recaudacion: 7,
+        ninos: [
+            { nombre: "Eithan Calderón", edad: 1, genero: "m" }
+        ]
+    },
+    {
+        mz: "6924", villa: "10", familia: "Bohórquez Vite",
+        cuota: "pendiente", recaudacion: 14,
+        ninos: [
+            { nombre: "Samuel Bohórquez", edad: 6, genero: "m" },
+            { nombre: "Suri Bohórquez", edad: 2, genero: "f" }
+        ]
+    },
+    {
+        mz: "6924", villa: "23", familia: "Guerra",
+        cuota: "pendiente", recaudacion: 21,
+        donacion: "24 colitas",
+        ninos: [
+            { nombre: "Justin Guerra", edad: 15, genero: "m" },
+            { nombre: "Jesús Guerra", edad: 8, genero: "m" },
+            { nombre: "Josué Guerra", edad: 5, genero: "m" }
+        ]
+    },
+    {
+        mz: "6924", villa: "28", familia: "Buste Leon",
+        cuota: "pendiente", recaudacion: 34,
+        donacion: "Dulces + $20 en efectivo",
+        ninos: [
+            { nombre: "Gael Francisco Buste Leon", edad: 2, genero: "m" },
+            { nombre: "Maisa Buste", edad: 11, genero: "f" }
+        ]
+    },
+    {
+        mz: "6924", villa: "32", familia: "Rodriguez Sanchez",
+        cuota: "pendiente", recaudacion: 14,
+        ninos: [
+            { nombre: "Sabrina Rodriguez", edad: 7, genero: "f" },
+            { nombre: "Santino Rodriguez", edad: 3, genero: "m" }
+        ]
+    },
+    /* ── Mz. 6925 ────────────────────────────────────────────── */
+    {
+        mz: "6925", villa: "3", familia: "Peralta Loor",
+        cuota: "pendiente", recaudacion: 7,
+        donacion: "Por confirmar",
+        ninos: [
+            { nombre: "Emma Valentina Peralta Loor", edad: 6, genero: "f" }
+        ]
+    },
+    {
+        mz: "6925", villa: "7", familia: "Zúñiga Bohórquez",
+        cuota: "pendiente", recaudacion: 14,
+        donacion: "Helados",
+        ninos: [
+            { nombre: "Yaret Zúñiga Bohórquez", edad: 9, genero: "m" },
+            { nombre: "Carlitos Zúñiga Bohórquez", edad: 2, genero: "m" }
+        ]
+    },
+    {
+        mz: "6925", villa: "8", familia: "Mosquera Andrade",
+        cuota: "pendiente", recaudacion: 7,
+        ninos: [
+            { nombre: "Sasha Mosquera", edad: 10, genero: "f" }
+        ]
+    },
+    {
+        mz: "6925", villa: "14", familia: "Tierra Ramón",
+        cuota: "pendiente", recaudacion: 7,
+        donacion: "Según lista (por confirmar)",
+        ninos: [
+            { nombre: "Fiorella Tierra Ramón", edad: 7, genero: "f" }
+        ]
+    },
+    {
+        mz: "6925", villa: "15", familia: "De La Ese",
+        cuota: "pendiente", recaudacion: 7,
+        ninos: [
+            { nombre: "Ismael Castro De La Ese", edad: 1, genero: "m" }
+        ]
+    },
+    {
+        mz: "6925", villa: "17", familia: "Reyes Merizalde",
+        cuota: "pendiente", recaudacion: 7,
+        donacion: "Dinero (monto por confirmar)",
+        ninos: [
+            { nombre: "Alaia Reyes Merizalde", edad: 5, genero: "f" }
+        ]
+    },
+    /* ── Mz. 6926 ────────────────────────────────────────────── */
+    {
+        mz: "6926", villa: "8", familia: "Echeverría Hernández",
+        cuota: "pendiente", recaudacion: 21,
+        donacion: "Bebidas",
+        ninos: [
+            { nombre: "Diem Echeverría Hernández", edad: 5, genero: "m" },
+            { nombre: "Elian Echeverría Hernández", edad: 5, genero: "m" },
+            { nombre: "Kiara Echeverría Hernández", edad: 2, genero: "f" }
+        ]
+    },
+    {
+        mz: "6926", villa: "15", familia: "Montes Macías",
+        cuota: "pendiente", recaudacion: 14,
+        ninos: [
+            { nombre: "Kerani Montes", edad: 0, genero: "f" },
+            { nombre: "Gareth André", edad: 0, genero: "m" }
+        ], detalle: "Ambos bebés (menos de 1 año)"
+    },
+    {
+        mz: "6926", villa: "22", familia: "Garcia Vasquez",
+        cuota: "pendiente", recaudacion: 7,
+        ninos: [
+            { nombre: "Niall Pesantes Garcia", edad: 7, genero: "m" }
+        ]
+    }
+];
+
+function renderParticipants() {
+    const tbody = document.querySelector('#participantsTable tbody');
+    if (!tbody || typeof participantesNavidad === 'undefined') return;
+
+    tbody.innerHTML = participantesNavidad.map(p => {
+        const esSoloDonante = p.ninos.length === 0;
+        let badgeClass, badgeText;
+        if (esSoloDonante) {
+            badgeClass = 'badge--na';
+            badgeText  = 'N/A';
+        } else {
+            badgeClass = p.cuota === 'pagado' ? 'badge--paid' : 'badge--pending';
+            badgeText  = p.cuota === 'pagado' ? 'Pagado' : 'Pendiente';
+        }
+
+        const CUOTA_NINO = 7;
+        const baseNinos  = p.ninos.length * CUOTA_NINO;
+        const extra      = p.recaudacion - baseNinos; // dinero en efectivo adicional
+        let recText;
+        if (esSoloDonante) {
+            recText = '—';
+        } else if (p.ninos.length === 0) {
+            recText = '$0';
+        } else {
+            const partes = [];
+            if (extra > 0) partes.push(`+$${extra} efectivo`);
+            recText = partes.length > 0
+                ? `$${p.recaudacion} <small style="color:var(--gray);font-weight:400;">(${partes.join(' ')})</small>`
+                : `$${p.recaudacion}`;
+        }
+
+        const ninosCount = p.ninos.length > 0 ? p.ninos.length : '—';
+
+        // Columna Detalle: lista de niños + nota
+        let detalleHtml = '';
+        if (p.ninos.length > 0) {
+            const items = p.ninos.map(n => {
+                const emoji = n.genero === 'm' ? '👦' : '👧';
+                const edadStr = n.edad === 0 ? '< 1 año' : `${n.edad} año${n.edad === 1 ? '' : 's'}`;
+                return `<li>${emoji} ${n.nombre} — ${edadStr}</li>`;
+            }).join('');
+            detalleHtml = `<ul class="children-list">${items}</ul>`;
+        }
+        if (p.detalle) {
+            detalleHtml += `<p style="font-size:0.82rem;color:var(--gray);margin-top:4px;">📝 ${p.detalle}</p>`;
+        }
+        if (!detalleHtml) detalleHtml = '—';
+
+        // Columna Donación: separada
+        const donacionHtml = p.donacion
+            ? `<span style="color:#2a9d8f;font-weight:500;">🎁 ${p.donacion}</span>`
+            : '—';
+
+        return `
+            <tr>
+                <td data-label="Mz.">${p.mz}</td>
+                <td data-label="Villa">${p.villa}</td>
+                <td data-label="Familia">${p.familia}</td>
+                <td data-label="Cuota"><span class="badge ${badgeClass}">${badgeText}</span></td>
+                <td data-label="Recaudación" class="text-center">${recText}</td>
+                <td data-label="N.º Niños" class="text-center">${ninosCount}</td>
+                <td data-label="Detalle">${detalleHtml}</td>
+                <td data-label="Donación">${donacionHtml}</td>
+            </tr>`;
+    }).join('');
+}

@@ -7,6 +7,69 @@
     <title>Eventos - Urb. Bonavila Etapa Fuego</title>
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* ── Acordeón de años ── */
+        .year-group { margin-bottom: 40px; }
+
+        .year-toggle {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            width: 100%;
+            background: none;
+            border: none;
+            border-bottom: 3px solid var(--primary);
+            padding: 10px 4px 12px;
+            cursor: pointer;
+            font-family: inherit;
+            text-align: left;
+            margin-bottom: 28px;
+        }
+
+        .year-toggle:hover .year-label { color: var(--primary); }
+
+        .year-label {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--dark);
+            transition: color 0.2s;
+        }
+
+        .year-count {
+            font-size: 0.82rem;
+            font-weight: 600;
+            background: rgba(230, 57, 70, 0.1);
+            color: var(--primary);
+            padding: 3px 11px;
+            border-radius: 20px;
+        }
+
+        .year-chevron {
+            margin-left: auto;
+            font-size: 1.1rem;
+            color: var(--gray);
+            transition: transform 0.3s ease;
+        }
+
+        .year-toggle[aria-expanded="false"] .year-chevron {
+            transform: rotate(-90deg);
+        }
+
+        .year-cards {
+            overflow: hidden;
+            transition: max-height 0.4s ease, opacity 0.3s ease;
+        }
+
+        .year-cards.collapsed {
+            max-height: 0 !important;
+            opacity: 0;
+        }
+
+        /* ── Banner navideño ── */
+        .event-hub-banner--navidad {
+            background: linear-gradient(135deg, #0d3b1e 0%, #1a6b3a 50%, #c0392b 100%);
+        }
+    </style>
 </head>
 <body>
     <header class="page-header page-header--events">
@@ -20,63 +83,95 @@
     </header>
 
     <main>
-    <main>
         <section class="section">
             <div class="container">
                 <div class="section-header">
-                    <h2>Próximos Eventos — 2026</h2>
-                    <p>Selecciona un evento para ver el programa completo y los hogares participantes</p>
+                    <h2>Todos los Eventos</h2>
+                    <p>Organizados por año — los más recientes siempre al tope</p>
                 </div>
 
-                <div class="events-hub">
+                <!-- ══════════════ AÑO 2026 ══════════════ -->
+                <div class="year-group" id="year-2026">
+                    <button class="year-toggle" aria-expanded="true" aria-controls="cards-2026" onclick="toggleYear(this)">
+                        <span class="year-label">📅 2026</span>
+                        <span class="year-count">3 eventos</span>
+                        <span class="year-chevron">▾</span>
+                    </button>
 
-                    <!-- TARJETA: DÍA DEL NIÑO -->
-                    <a href="evento-dia-nino-2026.html" class="event-hub-card">
-                        <div class="event-hub-banner event-hub-banner--nino">
-                            <span class="event-hub-emoji">🎈</span>
-                        </div>
-                        <div class="event-hub-body">
-                            <div class="event-hub-meta">
-                                <span class="event-hub-tag">Celebración Infantil</span>
-                                <span class="event-hub-status event-hub-status--upcoming">Próximo</span>
-                            </div>
-                            <h3>Día del Niño 2026</h3>
-                            <p>Una jornada llena de juegos y concursos para los más pequeños de la comunidad.</p>
-                            <div class="event-hub-details">
-                                <span>📅 Sábado, 6 de Junio de 2026 <em>(tentativa)</em></span>
-                                <span>⏰ 15:30 — 20:00</span>
-                                <span>📍 La Pérgola</span>
-                            </div>
-                            <div class="event-hub-footer">
-                                <span class="event-hub-cta">Ver detalles →</span>
-                            </div>
-                        </div>
-                    </a>
+                    <div class="events-hub year-cards" id="cards-2026">
 
-                    <!-- TARJETA: DÍA DEL PADRE -->
-                    <a href="evento-dia-padre-2026.html" class="event-hub-card">
-                        <div class="event-hub-banner event-hub-banner--padre">
-                            <span class="event-hub-emoji">👨‍👦</span>
-                        </div>
-                        <div class="event-hub-body">
-                            <div class="event-hub-meta">
-                                <span class="event-hub-tag">Celebración Familiar</span>
-                                <span class="event-hub-status event-hub-status--upcoming">Próximo</span>
+                        <!-- NAVIDAD 2026 -->
+                        <a href="eventos/2026/evento-navidad-2026.html" class="event-hub-card">
+                            <div class="event-hub-banner event-hub-banner--navidad">
+                                <span class="event-hub-emoji">🎄</span>
                             </div>
-                            <h3>Día del Padre 2026</h3>
-                            <p>Celebración especial para los papás de la urbanización con actividades y proyección del partido Ecuador vs Curazao del Mundial 2026.</p>
-                            <div class="event-hub-details">
-                                <span>📅 Sábado, 20 de Junio de 2026 <em>(tentativa)</em></span>
-                                <span>⏰ 17:00 — cierre del día</span>
-                                <span>📍 La Pérgola</span>
+                            <div class="event-hub-body">
+                                <div class="event-hub-meta">
+                                    <span class="event-hub-tag">Celebración Navideña</span>
+                                    <span class="event-hub-status event-hub-status--upcoming">Próximo</span>
+                                </div>
+                                <h3>Navidad 2026</h3>
+                                <p>¡Celebremos juntos la Navidad! Regalos, juegos y bocaditos para los niños y niñas de la comunidad.</p>
+                                <div class="event-hub-details">
+                                    <span>📅 Domingo, 20 de Diciembre de 2026</span>
+                                    <span>⏰ 14:00 — 18:00</span>
+                                    <span>📍 Club de la urbanización</span>
+                                </div>
+                                <div class="event-hub-footer">
+                                    <span class="event-hub-cta">Ver detalles →</span>
+                                </div>
                             </div>
-                            <div class="event-hub-footer">
-                                <span class="event-hub-cta">Ver detalles →</span>
-                            </div>
-                        </div>
-                    </a>
+                        </a>
 
-                </div>
+                        <!-- DÍA DEL PADRE 2026 -->
+                        <a href="eventos/2026/evento-dia-padre-2026.html" class="event-hub-card">
+                            <div class="event-hub-banner event-hub-banner--padre">
+                                <span class="event-hub-emoji">👨‍👦</span>
+                            </div>
+                            <div class="event-hub-body">
+                                <div class="event-hub-meta">
+                                    <span class="event-hub-tag">Celebración Familiar</span>
+                                    <span class="event-hub-status event-hub-status--past">Realizado</span>
+                                </div>
+                                <h3>Día del Padre 2026</h3>
+                                <p>Celebración especial para los papás de la urbanización con actividades y proyección del partido Ecuador vs Curazao del Mundial 2026.</p>
+                                <div class="event-hub-details">
+                                    <span>📅 Sábado, 20 de Junio de 2026</span>
+                                    <span>⏰ 17:00 — cierre del día</span>
+                                    <span>📍 La Pérgola</span>
+                                </div>
+                                <div class="event-hub-footer">
+                                    <span class="event-hub-cta">Ver detalles →</span>
+                                </div>
+                            </div>
+                        </a>
+
+                        <!-- DÍA DEL NIÑO 2026 -->
+                        <a href="eventos/2026/evento-dia-nino-2026.html" class="event-hub-card">
+                            <div class="event-hub-banner event-hub-banner--nino">
+                                <span class="event-hub-emoji">🎈</span>
+                            </div>
+                            <div class="event-hub-body">
+                                <div class="event-hub-meta">
+                                    <span class="event-hub-tag">Celebración Infantil</span>
+                                    <span class="event-hub-status event-hub-status--past">Realizado</span>
+                                </div>
+                                <h3>Día del Niño 2026</h3>
+                                <p>Una jornada llena de juegos y concursos para los más pequeños de la comunidad.</p>
+                                <div class="event-hub-details">
+                                    <span>📅 Sábado, 6 de Junio de 2026</span>
+                                    <span>⏰ 15:30 — 20:00</span>
+                                    <span>📍 La Pérgola</span>
+                                </div>
+                                <div class="event-hub-footer">
+                                    <span class="event-hub-cta">Ver detalles →</span>
+                                </div>
+                            </div>
+                        </a>
+
+                    </div><!-- /cards-2026 -->
+                </div><!-- /year-2026 -->
+
             </div>
         </section>
     </main>
@@ -85,5 +180,33 @@
 
     <script src="footer.js"></script>
     <script src="script.js"></script>
+    <script>
+        function toggleYear(btn) {
+            const expanded = btn.getAttribute('aria-expanded') === 'true';
+            const cards = document.getElementById(btn.getAttribute('aria-controls'));
+            if (expanded) {
+                // Collapse: fijar altura actual y luego a 0
+                cards.style.maxHeight = cards.scrollHeight + 'px';
+                requestAnimationFrame(() => {
+                    cards.classList.add('collapsed');
+                    btn.setAttribute('aria-expanded', 'false');
+                });
+            } else {
+                // Expand
+                cards.classList.remove('collapsed');
+                cards.style.maxHeight = cards.scrollHeight + 'px';
+                btn.setAttribute('aria-expanded', 'true');
+                // Limpiar maxHeight tras la transición para que sea fluido si cambia el contenido
+                cards.addEventListener('transitionend', () => {
+                    if (!cards.classList.contains('collapsed')) cards.style.maxHeight = 'none';
+                }, { once: true });
+            }
+        }
+
+        // Inicializar: año actual expandido sin restricción de altura
+        document.querySelectorAll('.year-cards:not(.collapsed)').forEach(el => {
+            el.style.maxHeight = 'none';
+        });
+    </script>
 </body>
 </html>
