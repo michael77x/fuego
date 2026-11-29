@@ -223,10 +223,11 @@ const participantesNavidad = [
     {
         mz: "6926", villa: "15", familia: "Montes Macías",
         cuota: "pendiente", recaudacion: 14,
+        donacion: "Paquete de cola de 24",
         ninos: [
-            { nombre: "Kerani Montes", edad: 0, genero: "f" },
+            { nombre: "Kerani Montes", edad: 3, genero: "f" },
             { nombre: "Gareth André", edad: 0, genero: "m" }
-        ], detalle: "Ambos bebés (menos de 1 año)"
+        ]
     },
     {
         mz: "6926", villa: "22", familia: "Garcia Vasquez",
