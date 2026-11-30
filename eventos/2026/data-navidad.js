@@ -210,7 +210,7 @@ const participantesNavidad = [
         cuota: "pagado", recaudacion: 7,
         transferencia: "Banco Bolivariano - 923180124",
         ninos: [
-            { nombre: "Ismael Castro De La Ese", edad: 1, genero: "m" }
+            { nombre: "Ismael Castro De La Ese", edad: 6, genero: "m" }
         ]
     },
     {
