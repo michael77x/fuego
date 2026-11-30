@@ -10,7 +10,8 @@ const participantesNavidad = [
     },
     {
         mz: "6919", villa: "11", familia: "Astudillo",
-        cuota: "pendiente", recaudacion: 7,
+        cuota: "pagado", recaudacion: 7,
+        transferencia: "Banco Pichincha - 103305885",
         ninos: [
             { nombre: "Ámbar Astudillo", edad: 13, genero: "f" }
         ]
@@ -128,7 +129,8 @@ const participantesNavidad = [
     },
     {
         mz: "6924", villa: "10", familia: "Bohórquez Vite",
-        cuota: "pendiente", recaudacion: 14,
+        cuota: "pagado", recaudacion: 14,
+        transferencia: "Discover/BLU - 109504",
         ninos: [
             { nombre: "Samuel Bohórquez", edad: 6, genero: "m" },
             { nombre: "Suri Bohórquez", edad: 2, genero: "f" }
@@ -207,6 +209,15 @@ const participantesNavidad = [
         donacion: "Dinero (monto por confirmar)",
         ninos: [
             { nombre: "Alaia Reyes Merizalde", edad: 5, genero: "f" }
+        ]
+    },
+    {
+        mz: "6925", villa: "16", familia: "Veloz Santillán",
+        cuota: "pagado", recaudacion: 14,
+        transferencia: "Banco Pichincha - 98551433",
+        ninos: [
+            { nombre: "Angelina Veloz", edad: 5, genero: "f" },
+            { nombre: "Vivian Veloz", edad: 8, genero: "f" }
         ]
     },
     /* ── Mz. 6926 ────────────────────────────────────────────── */
@@ -301,6 +312,7 @@ function renderParticipants() {
                 <td data-label="N.º Niños" class="text-center">${ninosCount}</td>
                 <td data-label="Detalle">${detalleHtml}</td>
                 <td data-label="Donación">${donacionHtml}</td>
+                <td data-label="Transferencia">${p.transferencia ? p.transferencia : '—'}</td>
             </tr>`;
     }).join('');
 }
