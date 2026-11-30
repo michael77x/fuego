@@ -2,19 +2,7 @@
     var nav = document.getElementById('site-navbar');
     if (!nav) return;
 
-    // Detectar nivel de profundidad según la ruta del script actual
-    var depth = 0;
-    var scripts = document.getElementsByTagName('script');
-    for (var i = 0; i < scripts.length; i++) {
-        var src = scripts[i].src;
-        if (src && src.indexOf('navbar.js') !== -1) {
-            var match = src.match(/\.\.\//g);
-            depth = match ? match.length : 0;
-            break;
-        }
-    }
-    
-    var prefix = depth > 0 ? Array(depth + 1).join('../') : '';
+    var prefix = nav.getAttribute('data-root') || '';
 
     nav.innerHTML = `
         <div class="logo">
