@@ -70,10 +70,10 @@ const participantesNavidad = [
     {
         mz: "6920", villa: "15", familia: "Andrade Lucas",
         cuota: "pendiente", recaudacion: 7,
-        donacion: "2 docenas de paletas",
+        donacion: "2 fundas de chupetes",
         ninos: [
-            { nombre: "Por confirmar", edad: 5, genero: "m" }
-        ], detalle: "Nombre del niño pendiente de confirmar"
+            { nombre: "Angel Andrade Lucas", edad: 5, genero: "m" }
+        ]
     },
     {
         mz: "6920", villa: "16", familia: "Chancay Gaona",
@@ -120,6 +120,14 @@ const participantesNavidad = [
         ]
     },
     /* ── Mz. 6924 ────────────────────────────────────────────── */
+    {
+        mz: "6924", villa: "1", familia: "Cuero Zambrano",
+        cuota: "pendiente", recaudacion: 7,
+        donacion: "Cola de 3lt",
+        ninos: [
+            { nombre: "Amaya Cuero", edad: 7, genero: "f" }
+        ]
+    },
     {
         mz: "6924", villa: "7", familia: "Calderón Heredero",
         cuota: "pendiente", recaudacion: 7,
@@ -208,7 +216,7 @@ const participantesNavidad = [
         cuota: "pendiente", recaudacion: 7,
         donacion: "Dinero (monto por confirmar)",
         ninos: [
-            { nombre: "Alaia Reyes Merizalde", edad: 5, genero: "f" }
+            { nombre: "Alaia Reyes Merizalde", edad: 6, genero: "f" }
         ]
     },
     {
@@ -229,6 +237,15 @@ const participantesNavidad = [
             { nombre: "Diem Echeverría Hernández", edad: 5, genero: "m" },
             { nombre: "Elian Echeverría Hernández", edad: 5, genero: "m" },
             { nombre: "Kiara Echeverría Hernández", edad: 2, genero: "f" }
+        ]
+    },
+    {
+        mz: "6926", villa: "14", familia: "Veloz Ayauca",
+        cuota: "pendiente", recaudacion: 21,
+        ninos: [
+            { nombre: "Paulette Veloz Ayauca", edad: 3, genero: "f" },
+            { nombre: "Matías Veloz Ayauca", edad: 1, genero: "m" },
+            { nombre: "Thiago Muñoz Veloz", edad: 5, genero: "m" }
         ]
     },
     {
