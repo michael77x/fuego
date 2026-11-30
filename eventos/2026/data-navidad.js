@@ -69,7 +69,8 @@ const participantesNavidad = [
     },
     {
         mz: "6920", villa: "15", familia: "Andrade Lucas",
-        cuota: "pendiente", recaudacion: 7,
+        cuota: "pagado", recaudacion: 7,
+        transferencia: "Banco Pichincha - 118498262",
         donacion: "2 fundas de chupetes",
         ninos: [
             { nombre: "Angel Andrade Lucas", edad: 5, genero: "m" }
@@ -206,7 +207,8 @@ const participantesNavidad = [
     },
     {
         mz: "6925", villa: "15", familia: "De La Ese",
-        cuota: "pendiente", recaudacion: 7,
+        cuota: "pagado", recaudacion: 7,
+        transferencia: "Banco Bolivariano - 923180124",
         ninos: [
             { nombre: "Ismael Castro De La Ese", edad: 1, genero: "m" }
         ]
