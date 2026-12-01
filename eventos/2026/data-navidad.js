@@ -1,6 +1,14 @@
 const participantesNavidad = [
     /* ── Mz. 6919 ────────────────────────────────────────────── */
     {
+        mz: "6919", villa: "9", familia: "Guale Palacios",
+        cuota: "pendiente", recaudacion: 14,
+        ninos: [
+            { nombre: "Juan Jareth Guale", edad: 10, genero: "m" },
+            { nombre: "Juan José Guale", edad: 10, genero: "m" }
+        ]
+    },
+    {
         mz: "6919", villa: "10", familia: "Paredes Espinoza",
         cuota: "pendiente", recaudacion: 7,
         donacion: "Bocaditos",
@@ -14,6 +22,14 @@ const participantesNavidad = [
         transferencia: "Banco Pichincha - 103305885",
         ninos: [
             { nombre: "Ámbar Astudillo", edad: 13, genero: "f" }
+        ]
+    },
+    {
+        mz: "6919", villa: "12", familia: "Galarza Freire",
+        cuota: "pagado", recaudacion: 7,
+        transferencia: "BdP - 191220261130152492446",
+        ninos: [
+            { nombre: "Santiago Isaías Galarza Freire", edad: 14, genero: "m" }
         ]
     },
     {
@@ -40,8 +56,9 @@ const participantesNavidad = [
     /* ── Mz. 6920 ────────────────────────────────────────────── */
     {
         mz: "6920", villa: "6", familia: "Soriano García",
-        cuota: "pendiente", recaudacion: 84,
-        donacion: "Bocaditos sal",
+        cuota: "pagado", recaudacion: 84,
+        transferencia: "Banco Pichincha - 213101071",
+        donacion: "Bocaditos sal y dulce",
         ninos: [
             { nombre: "Julio Eduardo Soriano Crespo", edad: 7, genero: "m" },
             { nombre: "Dalia Cepeda Solorzano", edad: 11, genero: "f" },
@@ -192,14 +209,16 @@ const participantesNavidad = [
     },
     {
         mz: "6925", villa: "8", familia: "Mosquera Andrade",
-        cuota: "pendiente", recaudacion: 7,
+        cuota: "pagado", recaudacion: 7,
+        transferencia: "Banco Guayaquil - 410000334483156",
         ninos: [
             { nombre: "Sasha Mosquera", edad: 10, genero: "f" }
         ]
     },
     {
         mz: "6925", villa: "14", familia: "Tierra Ramón",
-        cuota: "pendiente", recaudacion: 7,
+        cuota: "pagado", recaudacion: 7,
+        transferencia: "Produbanco - 213283020900",
         donacion: "Según lista (por confirmar)",
         ninos: [
             { nombre: "Fiorella Tierra Ramón", edad: 7, genero: "f" }
