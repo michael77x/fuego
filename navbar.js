@@ -14,7 +14,11 @@
         }
     }
     
-    var base = depth === 0 ? '' : '../../';
+    // Construir base según profundidad
+    var base = '';
+    for (var i = 0; i < depth; i++) {
+        base += '../';
+    }
 
     nav.innerHTML = `
         <div class="logo">
