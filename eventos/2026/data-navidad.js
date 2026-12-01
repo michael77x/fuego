@@ -10,7 +10,8 @@ const participantesNavidad = [
     },
     {
         mz: "6919", villa: "10", familia: "Paredes Espinoza",
-        cuota: "pendiente", recaudacion: 7,
+        cuota: "pagado", recaudacion: 7,
+        transferencia: "Produbanco - 193907020900",
         donacion: "Bocaditos",
         ninos: [
             { nombre: "José Andrés Paredes Espinoza", edad: 5, genero: "m" }
