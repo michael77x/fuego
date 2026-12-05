@@ -195,6 +195,13 @@ const participantesNavidad = [
         ]
     },
     {
+        mz: "6924", villa: "29", familia: "Izaguirre Patiño",
+        cuota: "pendiente", recaudacion: 7,
+        ninos: [
+            { nombre: "Margareth Izaguirre Patiño", edad: 2, genero: "f" }
+        ]
+    },
+    {
         mz: "6924", villa: "32", familia: "Rodriguez Sanchez",
         cuota: "pendiente", recaudacion: 14,
         ninos: [
