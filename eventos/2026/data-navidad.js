@@ -1,8 +1,19 @@
 const participantesNavidad = [
     /* ── Mz. 6919 ────────────────────────────────────────────── */
     {
+        mz: "6919", villa: "1", familia: "Arias Columbo",
+        cuota: "pagado", recaudacion: 14,
+        transferencia: "Banco Guayaquil - 410000336157822",
+        donacion: "Sandwich",
+        ninos: [
+            { nombre: "Natasha Amelia Arias Columbo", edad: 7, genero: "f" },
+            { nombre: "Noelia Maria Arias Columbo", edad: 13, genero: "f" }
+        ]
+    },
+    {
         mz: "6919", villa: "9", familia: "Guale Palacios",
-        cuota: "pendiente", recaudacion: 14,
+        cuota: "pagado", recaudacion: 14,
+        transferencia: "Banco Pichincha - 25228325",
         ninos: [
             { nombre: "Juan Jareth Guale", edad: 10, genero: "m" },
             { nombre: "Juan José Guale", edad: 10, genero: "m" }
@@ -41,7 +52,8 @@ const participantesNavidad = [
     },
     {
         mz: "6919", villa: "21", familia: "Del Campo",
-        cuota: "pendiente", recaudacion: 14,
+        cuota: "pagado", recaudacion: 14,
+        transferencia: "Banco Bolivariano - 937721279",
         ninos: [
             { nombre: "Elian Benavides", edad: 10, genero: "m" },
             { nombre: "Isabella Ortiz", edad: 0, genero: "f" }
@@ -193,10 +205,11 @@ const participantesNavidad = [
     /* ── Mz. 6925 ────────────────────────────────────────────── */
     {
         mz: "6925", villa: "3", familia: "Peralta Loor",
-        cuota: "pendiente", recaudacion: 7,
+        cuota: "pendiente", recaudacion: 14,
         donacion: "Por confirmar",
         ninos: [
-            { nombre: "Emma Valentina Peralta Loor", edad: 6, genero: "f" }
+            { nombre: "Emma Valentina Peralta Loor", edad: 6, genero: "f" },
+            { nombre: "Lucas Enrique Figueroa Peralta", edad: 9, genero: "m" }
         ]
     },
     {
@@ -259,6 +272,15 @@ const participantesNavidad = [
             { nombre: "Diem Echeverría Hernández", edad: 5, genero: "m" },
             { nombre: "Elian Echeverría Hernández", edad: 5, genero: "m" },
             { nombre: "Kiara Echeverría Hernández", edad: 2, genero: "f" }
+        ]
+    },
+    {
+        mz: "6926", villa: "10", familia: "López García; Saldaña Sotomayor",
+        cuota: "pagado", recaudacion: 14,
+        transferencia: "Banco Pichincha - 85673246",
+        ninos: [
+            { nombre: "Christian Elyan López García", edad: 0, genero: "m" },
+            { nombre: "Marcos Evan Saldaña Sotomayor", edad: 3, genero: "m" }
         ]
     },
     {
