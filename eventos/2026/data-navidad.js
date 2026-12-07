@@ -188,6 +188,14 @@ const participantesNavidad = [
         ]
     },
     {
+        mz: "6924", villa: "11", familia: "Ortiz Quijije",
+        cuota: "pendiente", recaudacion: 7,
+        donacion: "Cuota",
+        ninos: [
+            { nombre: "Bruno Ortiz", edad: 4, genero: "m" }
+        ]
+    },
+    {
         mz: "6924", villa: "23", familia: "Guerra",
         cuota: "pendiente", recaudacion: 21,
         donacion: "24 colitas",
