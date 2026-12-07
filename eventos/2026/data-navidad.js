@@ -68,6 +68,18 @@ const participantesNavidad = [
     },
     /* ── Mz. 6920 ────────────────────────────────────────────── */
     {
+        mz: "6920", villa: "5", familia: "Chalen Marquez",
+        cuota: "pagado", recaudacion: 35,
+        transferencia: "Banco Pichincha - 47911350",
+        ninos: [
+            { nombre: "Einar del Barco Delgado", edad: 0, genero: "m" },
+            { nombre: "Ibeht Ruiz Chalen", edad: 0, genero: "f" },
+            { nombre: "Belen Tutiven Chalen", edad: 0, genero: "f" },
+            { nombre: "Ithan Ruiz Chalen", edad: 0, genero: "m" },
+            { nombre: "Charlotte Ruiz Chalen", edad: 0, genero: "f" }
+        ], detalle: "Edades por confirmar"
+    },
+    {
         mz: "6920", villa: "6", familia: "Soriano García",
         cuota: "pagado", recaudacion: 84,
         transferencia: "Banco Pichincha - 213101071",
@@ -212,7 +224,8 @@ const participantesNavidad = [
     /* ── Mz. 6925 ────────────────────────────────────────────── */
     {
         mz: "6925", villa: "3", familia: "Peralta Loor",
-        cuota: "pendiente", recaudacion: 14,
+        cuota: "pagado", recaudacion: 14,
+        transferencia: "Banco Pichincha - 117391338",
         donacion: "Por confirmar",
         ninos: [
             { nombre: "Emma Valentina Peralta Loor", edad: 6, genero: "f" },
