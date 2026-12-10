@@ -69,15 +69,15 @@ const participantesNavidad = [
     /* ── Mz. 6920 ────────────────────────────────────────────── */
     {
         mz: "6920", villa: "5", familia: "Chalen Marquez",
-        cuota: "pagado", recaudacion: 35,
+        cuota: "pagado", recaudacion: 29,
         transferencia: "Banco Pichincha - 47911350",
         ninos: [
-            { nombre: "Einar del Barco Delgado", edad: 0, genero: "m" },
-            { nombre: "Ibeht Ruiz Chalen", edad: 0, genero: "f" },
-            { nombre: "Belen Tutiven Chalen", edad: 0, genero: "f" },
-            { nombre: "Ithan Ruiz Chalen", edad: 0, genero: "m" },
-            { nombre: "Charlotte Ruiz Chalen", edad: 0, genero: "f" }
-        ], detalle: "Edades por confirmar"
+            { nombre: "Einar del Barco Delgado", edad: 2, genero: "m" },
+            { nombre: "Ibeht Ruiz Chalen", edad: 1, genero: "f" },
+            { nombre: "Belen Tutiven Chalen", edad: 3, genero: "f" },
+            { nombre: "Ithan Ruiz Chalen", edad: 9, genero: "m" },
+            { nombre: "Charlotte Ruiz Chalen", edad: 7, genero: "f" }
+        ], detalle: "Devolución de $6"
     },
     {
         mz: "6920", villa: "6", familia: "Soriano García",
@@ -173,7 +173,8 @@ const participantesNavidad = [
     },
     {
         mz: "6924", villa: "7", familia: "Calderón Heredero",
-        cuota: "pendiente", recaudacion: 7,
+        cuota: "pagado", recaudacion: 7,
+        transferencia: "Banco Guayaquil - 410000341469006",
         ninos: [
             { nombre: "Eithan Calderón", edad: 1, genero: "m" }
         ]
@@ -189,7 +190,8 @@ const participantesNavidad = [
     },
     {
         mz: "6924", villa: "11", familia: "Ortiz Quijije",
-        cuota: "pendiente", recaudacion: 7,
+        cuota: "pagado", recaudacion: 7,
+        transferencia: "Banco Pichincha - 133046572",
         donacion: "Cuota",
         ninos: [
             { nombre: "Bruno Ortiz", edad: 4, genero: "m" }
@@ -228,6 +230,14 @@ const participantesNavidad = [
             { nombre: "Sabrina Rodriguez", edad: 7, genero: "f" },
             { nombre: "Santino Rodriguez", edad: 3, genero: "m" }
         ]
+    },
+    {
+        mz: "6924", villa: "36", familia: "Sailema Torres",
+        cuota: "pagado", recaudacion: 14,
+        transferencia: "Banco Guayaquil - 410000340976355",
+        ninos: [
+            { nombre: "Niño/a Sailema", edad: 0, genero: "m" }
+        ], detalle: "Nombre y edad por confirmar. +$7 efectivo, devolución $6"
     },
     /* ── Mz. 6925 ────────────────────────────────────────────── */
     {
