@@ -61,7 +61,8 @@ const participantesNavidad = [
     },
     {
         mz: "6919", villa: "22", familia: "Sabagay Suárez",
-        cuota: "pendiente", recaudacion: 7,
+        cuota: "pagado", recaudacion: 7,
+        transferencia: "Banco Guayaquil - 410000343280604",
         ninos: [
             { nombre: "Emma Sabagay", edad: 7, genero: "f" }
         ]
@@ -146,7 +147,8 @@ const participantesNavidad = [
     },
     {
         mz: "6922", villa: "13", familia: "Quiñónez Medina",
-        cuota: "pendiente", recaudacion: 7,
+        cuota: "pagado", recaudacion: 7,
+        transferencia: "Banco Bolivariano - 954876477",
         donacion: "Funda de caramelos y paquete de galletas Tango",
         ninos: [
             { nombre: "Kiana Quiñónez Medina", edad: 2, genero: "f" }
@@ -286,8 +288,9 @@ const participantesNavidad = [
     },
     {
         mz: "6925", villa: "17", familia: "Reyes Merizalde",
-        cuota: "pendiente", recaudacion: 7,
-        donacion: "Dinero (monto por confirmar)",
+        cuota: "pagado", recaudacion: 22,
+        transferencia: "Banco Guayaquil - 410000334557845",
+        donacion: "$15 en efectivo",
         ninos: [
             { nombre: "Alaia Reyes Merizalde", edad: 6, genero: "f" }
         ]
