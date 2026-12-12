@@ -200,6 +200,14 @@ const participantesNavidad = [
         ]
     },
     {
+        mz: "6924", villa: "14", familia: "Alvarez Chávez; Valdospino Ramos",
+        cuota: "pendiente", recaudacion: 14,
+        ninos: [
+            { nombre: "Leonel Alvarez Chávez", edad: 11, genero: "m" },
+            { nombre: "Eithan Valdospino Ramos", edad: 3, genero: "m" }
+        ]
+    },
+    {
         mz: "6924", villa: "23", familia: "Guerra",
         cuota: "pendiente", recaudacion: 21,
         donacion: "24 colitas",
