@@ -209,7 +209,8 @@ const participantesNavidad = [
     },
     {
         mz: "6924", villa: "23", familia: "Guerra",
-        cuota: "pendiente", recaudacion: 21,
+        cuota: "pagado", recaudacion: 21,
+        transferencia: "Banco Pichincha - 80228050",
         donacion: "24 colitas",
         ninos: [
             { nombre: "Justin Guerra", edad: 15, genero: "m" },
