@@ -139,6 +139,15 @@ const participantesNavidad = [
     },
     /* ── Mz. 6922 ────────────────────────────────────────────── */
     {
+        mz: "6922", villa: "2", familia: "Olvera Sailema; Rodríguez Sailema",
+        cuota: "pagado", recaudacion: 14,
+        transferencia: "Banco Guayaquil - 410000340976355",
+        ninos: [
+            { nombre: "Mathius Olvera Sailema", edad: 11, genero: "m" },
+            { nombre: "Keyler Rodríguez Sailema", edad: 6, genero: "m" }
+        ]
+    },
+    {
         mz: "6922", villa: "11", familia: "Rodriguez Manzaba",
         cuota: "pendiente", recaudacion: 7,
         donacion: "Por confirmar",
@@ -251,14 +260,6 @@ const participantesNavidad = [
             { nombre: "Sabrina Rodriguez", edad: 7, genero: "f" },
             { nombre: "Santino Rodriguez", edad: 3, genero: "m" }
         ]
-    },
-    {
-        mz: "6924", villa: "36", familia: "Sailema Torres",
-        cuota: "pagado", recaudacion: 14,
-        transferencia: "Banco Guayaquil - 410000340976355",
-        ninos: [
-            { nombre: "Niño/a Sailema", edad: 0, genero: "m" }
-        ], detalle: "Nombre y edad por confirmar. +$7 efectivo, devolución $6"
     },
     /* ── Mz. 6925 ────────────────────────────────────────────── */
     {
@@ -374,6 +375,7 @@ const participantesNavidad = [
     {
         mz: "6926", villa: "22", familia: "Garcia Vasquez",
         cuota: "pendiente", recaudacion: 7,
+        donacion: "25 empanadas de queso",
         ninos: [
             { nombre: "Niall Pesantes Garcia", edad: 7, genero: "m" }
         ]
