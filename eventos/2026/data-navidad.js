@@ -103,7 +103,7 @@ const participantesNavidad = [
     {
         mz: "6920", villa: "14", familia: "Redrovan Rugel",
         cuota: "pendiente", recaudacion: 21,
-        donacion: "Sanduches y 4 gaseosas",
+        donacion: "Sanduches y 2 gaseosas",
         ninos: [
             { nombre: "Benjamín Redrovan Rugel", edad: 7, genero: "m" },
             { nombre: "Belén Martínez Alejandro", edad: 11, genero: "f" },
