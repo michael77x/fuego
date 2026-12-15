@@ -102,13 +102,14 @@ const participantesNavidad = [
     },
     {
         mz: "6920", villa: "14", familia: "Redrovan Rugel",
-        cuota: "pendiente", recaudacion: 21,
-        donacion: "2 gaseosas",
+        cuota: "pagado", recaudacion: 7,
+        transferencia: "Banco Guayaquil - 410000347263617",
+        donacion: "Sanduchitos y 2 gaseosas",
         ninos: [
             { nombre: "Benjamín Redrovan Rugel", edad: 7, genero: "m" },
             { nombre: "Belén Martínez Alejandro", edad: 11, genero: "f" },
             { nombre: "Yssabel Pérez Veloz", edad: 8, genero: "f" }
-        ]
+        ], detalle: "Pago parcial $7 de $21 total"
     },
     {
         mz: "6920", villa: "15", familia: "Andrade Lucas",
@@ -346,7 +347,8 @@ const participantesNavidad = [
     },
     {
         mz: "6926", villa: "13", familia: "Morales Santiana",
-        cuota: "pendiente", recaudacion: 28,
+        cuota: "pagado", recaudacion: 28,
+        transferencia: "Banco Pichincha - 205544243",
         ninos: [
             { nombre: "Kiara Thayreth Morales Santiana", edad: 6, genero: "f" },
             { nombre: "Thiago José Morales Santiana", edad: 5, genero: "m" },
