@@ -121,7 +121,8 @@ const participantesNavidad = [
     },
     {
         mz: "6920", villa: "16", familia: "Chancay Gaona",
-        cuota: "pendiente", recaudacion: 7,
+        cuota: "pagado", recaudacion: 7,
+        transferencia: "Banco Pichincha - 150855105",
         donacion: "Empanadas",
         ninos: [
             { nombre: "Jeremías Chancay", edad: 7, genero: "m" }
@@ -179,6 +180,15 @@ const participantesNavidad = [
         transferencia: "Banco Guayaquil - 410000341469006",
         ninos: [
             { nombre: "Eithan Calderón", edad: 1, genero: "m" }
+        ]
+    },
+    {
+        mz: "6924", villa: "9", familia: "Olaya Apolinario; Ruiz Apolinario",
+        cuota: "pagado", recaudacion: 14,
+        transferencia: "Banco Pichincha - 14962574",
+        ninos: [
+            { nombre: "Dominique Olaya Apolinario", edad: 12, genero: "f" },
+            { nombre: "Yunet Ruiz Apolinario", edad: 7, genero: "f" }
         ]
     },
     {
@@ -331,6 +341,16 @@ const participantesNavidad = [
         ninos: [
             { nombre: "Christian Elyan López García", edad: 0, genero: "m" },
             { nombre: "Marcos Evan Saldaña Sotomayor", edad: 3, genero: "m" }
+        ]
+    },
+    {
+        mz: "6926", villa: "13", familia: "Morales Santiana",
+        cuota: "pendiente", recaudacion: 28,
+        ninos: [
+            { nombre: "Kiara Thayreth Morales Santiana", edad: 6, genero: "f" },
+            { nombre: "Thiago José Morales Santiana", edad: 5, genero: "m" },
+            { nombre: "Zoila Thays Morales Santiana", edad: 3, genero: "f" },
+            { nombre: "Theo Maximiliano Morales Santiana", edad: 1, genero: "m" }
         ]
     },
     {
