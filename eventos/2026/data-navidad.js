@@ -256,7 +256,8 @@ const participantesNavidad = [
     },
     {
         mz: "6924", villa: "32", familia: "Rodriguez Sanchez",
-        cuota: "pendiente", recaudacion: 14,
+        cuota: "pagado", recaudacion: 14,
+        transferencia: "Banco Bolivariano - 971331242",
         ninos: [
             { nombre: "Sabrina Rodriguez", edad: 7, genero: "f" },
             { nombre: "Santino Rodriguez", edad: 3, genero: "m" }
