@@ -185,6 +185,15 @@ const participantesNavidad = [
         ]
     },
     {
+        mz: "6924", villa: "2", familia: "Soriano Tapia; Valle Salas",
+        cuota: "pagado", recaudacion: 15,
+        transferencia: "Banco Pichincha - 8038905",
+        ninos: [
+            { nombre: "David Soriano Tapia", edad: 2, genero: "m" },
+            { nombre: "Leandro Valle Salas", edad: 5, genero: "m" }
+        ], detalle: "+$1 efectivo"
+    },
+    {
         mz: "6924", villa: "7", familia: "Calderón Heredero",
         cuota: "pagado", recaudacion: 7,
         transferencia: "Banco Guayaquil - 410000341469006",
