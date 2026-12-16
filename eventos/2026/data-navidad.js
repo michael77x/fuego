@@ -368,7 +368,8 @@ const participantesNavidad = [
     },
     {
         mz: "6926", villa: "14", familia: "Veloz Ayauca",
-        cuota: "pendiente", recaudacion: 21,
+        cuota: "pagado", recaudacion: 21,
+        transferencia: "Banco Guayaquil - 410000348461702",
         ninos: [
             { nombre: "Paulette Veloz Ayauca", edad: 3, genero: "f" },
             { nombre: "Matías Veloz Ayauca", edad: 1, genero: "m" },
