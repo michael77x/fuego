@@ -168,7 +168,8 @@ const participantesNavidad = [
     /* ── Mz. 6923 ────────────────────────────────────────────── */
     {
         mz: "6923", villa: "5", familia: "Remache Pincay",
-        cuota: "pendiente", recaudacion: 14,
+        cuota: "pagado", recaudacion: 14,
+        transferencia: "Banco Bolivariano - 976142228",
         donacion: "50 empanaditas",
         ninos: [
             { nombre: "Ariana Arlette", edad: 10, genero: "f" },
@@ -285,7 +286,8 @@ const participantesNavidad = [
     },
     {
         mz: "6925", villa: "7", familia: "Zúñiga Bohórquez",
-        cuota: "pendiente", recaudacion: 14,
+        cuota: "pagado", recaudacion: 14,
+        transferencia: "Banco Pichincha - 13949756",
         donacion: "Helados",
         ninos: [
             { nombre: "Yaret Zúñiga Bohórquez", edad: 9, genero: "m" },
