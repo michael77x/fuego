@@ -340,7 +340,7 @@ const participantesNavidad = [
     /* ── Mz. 6926 ────────────────────────────────────────────── */
     {
         mz: "6926", villa: "8", familia: "Echeverría Hernández",
-        cuota: "pendiente", recaudacion: 21,
+        cuota: "pagado", recaudacion: 21,
         donacion: "Bebidas",
         ninos: [
             { nombre: "Diem Echeverría Hernández", edad: 5, genero: "m" },
