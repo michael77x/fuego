@@ -412,6 +412,15 @@ const participantesNavidad = [
             { nombre: "Ismael Rosales Jara", edad: 0, genero: "m" },
             { nombre: "Elías Rosales Jara", edad: 6, genero: "m" }
         ], detalle: "Ismael: Bebé (edad por confirmar)"
+    },
+    /* ── Mz. 6931 ────────────────────────────────────────────── */
+    {
+        mz: "6931", villa: "20", familia: "Rosales Jara",
+        cuota: "pagado", recaudacion: 14,
+        ninos: [
+            { nombre: "Ismael Rosales Jara", edad: 0, genero: "m" },
+            { nombre: "Elías Rosales Jara", edad: 6, genero: "m" }
+        ], detalle: "Ismael: Bebé (edad por confirmar)"
     }
 ];
 
