@@ -394,6 +394,15 @@ const participantesNavidad = [
         ninos: [
             { nombre: "Niall Pesantes Garcia", edad: 7, genero: "m" }
         ]
+    },
+    /* ── Mz. 6931 ────────────────────────────────────────────── */
+    {
+        mz: "6931", villa: "20", familia: "Rosales Jara",
+        cuota: "pagado", recaudacion: 14,
+        ninos: [
+            { nombre: "Ismael Rosales Jara", edad: 0, genero: "m" },
+            { nombre: "Elías Rosales Jara", edad: 6, genero: "m" }
+        ], detalle: "Ismael: Bebé (edad por confirmar)"
     }
 ];
 
