@@ -273,6 +273,14 @@ const participantesNavidad = [
             { nombre: "Santino Rodriguez", edad: 3, genero: "m" }
         ]
     },
+    {
+        mz: "6924", villa: "34", familia: "Villafuerte Solís",
+        cuota: "pagado", recaudacion: 7,
+        transferencia: "Banco Pichincha - 23027043",
+        ninos: [
+            { nombre: "Harry Gabriel Villafuerte Solís", edad: 2, genero: "m" }
+        ]
+    },
     /* ── Mz. 6925 ────────────────────────────────────────────── */
     {
         mz: "6925", villa: "3", familia: "Peralta Loor",
@@ -396,18 +404,9 @@ const participantesNavidad = [
             { nombre: "Niall Pesantes Garcia", edad: 7, genero: "m" }
         ]
     },
-    /* ── Mz. 5024 ────────────────────────────────────────────── */
+    /* ── Mz. 6924 ────────────────────────────────────────────── */
     {
-        mz: "5024", villa: "34", familia: "Villafuerte Solís",
-        cuota: "pagado", recaudacion: 7,
-        transferencia: "Banco Pichincha - 23027043",
-        ninos: [
-            { nombre: "Harry Gabriel Villafuerte Solís", edad: 2, genero: "m" }
-        ]
-    },
-    /* ── Mz. 6931 ────────────────────────────────────────────── */
-    {
-        mz: "6931", villa: "20", familia: "Rosales Jara",
+        mz: "6924", villa: "1", familia: "Cuero Zambrano",
         cuota: "pagado", recaudacion: 14,
         ninos: [
             { nombre: "Ismael Rosales Jara", edad: 0, genero: "m" },
