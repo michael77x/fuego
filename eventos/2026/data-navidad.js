@@ -102,14 +102,14 @@ const participantesNavidad = [
     },
     {
         mz: "6920", villa: "14", familia: "Redrovan Rugel",
-        cuota: "pagado", recaudacion: 7,
-        transferencia: "Banco Guayaquil - 410000347263617",
+        cuota: "pagado", recaudacion: 14,
+        transferencia: "Banco Guayaquil - 410000347263617; Banco Pichincha - 32689221",
         donacion: "Sanduchitos y 2 gaseosas",
         ninos: [
             { nombre: "Benjamín Redrovan Rugel", edad: 7, genero: "m" },
             { nombre: "Belén Martínez Alejandro", edad: 11, genero: "f" },
             { nombre: "Yssabel Pérez Veloz", edad: 8, genero: "f" }
-        ], detalle: "Pago parcial $7 de $21 total"
+        ], detalle: "2 pagos: $7 + $7 = $14 de $21 total"
     },
     {
         mz: "6920", villa: "15", familia: "Andrade Lucas",
@@ -389,10 +389,20 @@ const participantesNavidad = [
     },
     {
         mz: "6926", villa: "22", familia: "Garcia Vasquez",
-        cuota: "pendiente", recaudacion: 7,
+        cuota: "pagado", recaudacion: 7,
+        transferencia: "Banco Pichincha - 5563015",
         donacion: "25 empanadas de queso",
         ninos: [
             { nombre: "Niall Pesantes Garcia", edad: 7, genero: "m" }
+        ]
+    },
+    /* ── Mz. 5024 ────────────────────────────────────────────── */
+    {
+        mz: "5024", villa: "34", familia: "Villafuerte Solís",
+        cuota: "pagado", recaudacion: 7,
+        transferencia: "Banco Pichincha - 23027043",
+        ninos: [
+            { nombre: "Harry Gabriel Villafuerte Solís", edad: 2, genero: "m" }
         ]
     },
     /* ── Mz. 6931 ────────────────────────────────────────────── */
