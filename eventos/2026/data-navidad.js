@@ -404,15 +404,6 @@ const participantesNavidad = [
             { nombre: "Niall Pesantes Garcia", edad: 7, genero: "m" }
         ]
     },
-    /* ── Mz. 6924 ────────────────────────────────────────────── */
-    {
-        mz: "6924", villa: "1", familia: "Cuero Zambrano",
-        cuota: "pagado", recaudacion: 14,
-        ninos: [
-            { nombre: "Ismael Rosales Jara", edad: 0, genero: "m" },
-            { nombre: "Elías Rosales Jara", edad: 6, genero: "m" }
-        ], detalle: "Ismael: Bebé (edad por confirmar)"
-    },
     /* ── Mz. 6931 ────────────────────────────────────────────── */
     {
         mz: "6931", villa: "20", familia: "Rosales Jara",
@@ -420,7 +411,7 @@ const participantesNavidad = [
         ninos: [
             { nombre: "Ismael Rosales Jara", edad: 0, genero: "m" },
             { nombre: "Elías Rosales Jara", edad: 6, genero: "m" }
-        ], detalle: "Ismael: Bebé (edad por confirmar)"
+        ], detalle: "Ismael: 4 meses"
     }
 ];
 
