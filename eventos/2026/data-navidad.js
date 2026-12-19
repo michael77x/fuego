@@ -259,7 +259,8 @@ const participantesNavidad = [
     },
     {
         mz: "6924", villa: "29", familia: "Izaguirre Patiño",
-        cuota: "inactivo", recaudacion: 7,
+        cuota: "pagado", recaudacion: 7,
+        transferencia: "Banco Pichincha - 72715795",
         ninos: [
             { nombre: "Margareth Izaguirre Patiño", edad: 2, genero: "f" }
         ]
