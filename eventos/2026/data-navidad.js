@@ -231,7 +231,8 @@ const participantesNavidad = [
     },
     {
         mz: "6924", villa: "14", familia: "Alvarez Chávez; Valdospino Ramos",
-        cuota: "inactivo", recaudacion: 14,
+        cuota: "pagado", recaudacion: 14,
+        transferencia: "Banco Pichincha - 15622753",
         ninos: [
             { nombre: "Leonel Alvarez Chávez", edad: 11, genero: "m" },
             { nombre: "Eithan Valdospino Ramos", edad: 3, genero: "m" }
