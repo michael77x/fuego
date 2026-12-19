@@ -313,6 +313,15 @@ const participantesNavidad = [
         ]
     },
     {
+        mz: "6925", villa: "11", familia: "Rios Pluas",
+        cuota: "pagado", recaudacion: 14,
+        transferencia: "Banco Pichincha - 35516379",
+        ninos: [
+            { nombre: "Lucciano Darkiel Rios Pluas", edad: 6, genero: "m" },
+            { nombre: "Lucas Maximiano Rios Pluas", edad: 5, genero: "m" }
+        ]
+    },
+    {
         mz: "6925", villa: "14", familia: "Tierra Ramón",
         cuota: "pagado", recaudacion: 7,
         transferencia: "Produbanco - 213283020900",
