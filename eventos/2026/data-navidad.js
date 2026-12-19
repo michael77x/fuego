@@ -132,7 +132,7 @@ const participantesNavidad = [
     /* ── Mz. 6921 ────────────────────────────────────────────── */
     {
         mz: "6921", villa: "10", familia: "Garzón Erazo",
-        cuota: "pendiente", recaudacion: 7,
+        cuota: "inactivo", recaudacion: 7,
         donacion: "Por confirmar",
         ninos: [
             { nombre: "Alice Garzón Erazo", edad: 7, genero: "f" }
@@ -150,7 +150,7 @@ const participantesNavidad = [
     },
     {
         mz: "6922", villa: "11", familia: "Rodriguez Manzaba",
-        cuota: "pendiente", recaudacion: 7,
+        cuota: "inactivo", recaudacion: 7,
         donacion: "Por confirmar",
         ninos: [
             { nombre: "Bradley Ezequiel", edad: 5, genero: "m" }
@@ -179,7 +179,7 @@ const participantesNavidad = [
     /* ── Mz. 6924 ────────────────────────────────────────────── */
     {
         mz: "6924", villa: "1", familia: "Cuero Zambrano",
-        cuota: "pendiente", recaudacion: 7,
+        cuota: "inactivo", recaudacion: 7,
         donacion: "Cola de 3lt",
         ninos: [
             { nombre: "Amaya Cuero", edad: 7, genero: "f" }
@@ -231,7 +231,7 @@ const participantesNavidad = [
     },
     {
         mz: "6924", villa: "14", familia: "Alvarez Chávez; Valdospino Ramos",
-        cuota: "pendiente", recaudacion: 14,
+        cuota: "inactivo", recaudacion: 14,
         ninos: [
             { nombre: "Leonel Alvarez Chávez", edad: 11, genero: "m" },
             { nombre: "Eithan Valdospino Ramos", edad: 3, genero: "m" }
@@ -250,7 +250,7 @@ const participantesNavidad = [
     },
     {
         mz: "6924", villa: "28", familia: "Buste Leon",
-        cuota: "pendiente", recaudacion: 34,
+        cuota: "inactivo", recaudacion: 34,
         donacion: "Dulces + $20 en efectivo",
         ninos: [
             { nombre: "Gael Francisco Buste Leon", edad: 2, genero: "m" },
@@ -259,7 +259,7 @@ const participantesNavidad = [
     },
     {
         mz: "6924", villa: "29", familia: "Izaguirre Patiño",
-        cuota: "pendiente", recaudacion: 7,
+        cuota: "inactivo", recaudacion: 7,
         ninos: [
             { nombre: "Margareth Izaguirre Patiño", edad: 2, genero: "f" }
         ]
@@ -388,7 +388,7 @@ const participantesNavidad = [
     },
     {
         mz: "6926", villa: "15", familia: "Montes Macías",
-        cuota: "pendiente", recaudacion: 14,
+        cuota: "inactivo", recaudacion: 14,
         donacion: "Paquete de cola de 24",
         ninos: [
             { nombre: "Kerani Montes", edad: 3, genero: "f" },
@@ -428,7 +428,10 @@ function renderParticipants() {
     const tbody = document.querySelector('#participantsTable tbody');
     if (!tbody || typeof participantesNavidad === 'undefined') return;
 
-    tbody.innerHTML = participantesNavidad.map(p => {
+    // Filtrar solo familias activas (excluir "inactivo")
+    const familiasActivas = participantesNavidad.filter(p => p.cuota !== 'inactivo');
+
+    tbody.innerHTML = familiasActivas.map(p => {
         const esSoloDonante = p.ninos.length === 0;
         let badgeClass, badgeText;
         if (esSoloDonante) {
