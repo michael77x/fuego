@@ -318,7 +318,7 @@ const participantesNavidad = [
         transferencia: "Banco Pichincha - 35516379",
         ninos: [
             { nombre: "Lucciano Darkiel Rios Pluas", edad: 6, genero: "m" },
-            { nombre: "Lucas Maximiano Rios Pluas", edad: 5, genero: "m" }
+            { nombre: "Lucas Maximiliano Rios Pluas", edad: 5, genero: "m" }
         ]
     },
     {
