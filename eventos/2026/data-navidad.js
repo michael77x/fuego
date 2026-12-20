@@ -399,11 +399,11 @@ const participantesNavidad = [
     },
     {
         mz: "6926", villa: "15", familia: "Montes Macías",
-        cuota: "inactivo", recaudacion: 14,
+        cuota: "pagado", recaudacion: 7,
+        transferencia: "Transferencia - 20261220004555",
         donacion: "Paquete de cola de 24",
         ninos: [
-            { nombre: "Kerani Montes", edad: 3, genero: "f" },
-            { nombre: "Gareth André", edad: 0, genero: "m" }
+            { nombre: "Kerani Montes", edad: 3, genero: "f" }
         ]
     },
     {
